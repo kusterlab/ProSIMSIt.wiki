@@ -9,8 +9,8 @@
 * spectra_type: Mass spec file format, mzml or raw
 
 # Prosit-specific parameters
-* intensity_model: Utilized Prosit intensity model for Oktoberfest; we recommend "Prosit_2020_intensity_TMT" or ""
-* irt_model: Utilized Prosit retention time model for Oktoberfest; we recommend "Prosit_2020_irt_TMT" or ""
+* intensity_model: Utilized Prosit intensity model for Oktoberfest; we recommend "Prosit_2020_intensity_TMT" or "Prosit_2024_intensity_PTMs_gl"
+* irt_model: Utilized Prosit retention time model for Oktoberfest; we recommend "Prosit_2020_irt_TMT" or "rosit_2024_irt_PTMs_gl"
 * prediction_server: Koina instance utilized by Oktoberfest, e.g. "koina.wilhelmlab.org:443"
 * ssl: Keep on "true" if using public Koina instances
 * ms_analyzer: "ot" for Orbitrap or "it" for Ion Trap
